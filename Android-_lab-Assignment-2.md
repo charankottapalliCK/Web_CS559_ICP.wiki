@@ -18,4 +18,19 @@
 ![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/sortTree.jpeg)
 
 # Android UI/Login
+
+## SignUp Page
+![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/SignUp_page.png)
+
+##SignUp Code
+![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/SignUpCode.png)
+
+##Login Page
+![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/LoginPAge.png)
+
+## FaceBook Login Screenshot
+![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/LoginwithFB.png)
+
+##Login Code
+![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/loginCode.png)
  
