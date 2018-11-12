@@ -11,7 +11,7 @@
 
 ![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/cameraBitmap.jpeg)
 
-##Save to File and reading using FileInput/Output Stream, BufferedReader
+## Save to File and reading using FileInput/Output Stream, BufferedReader
 
 ![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/file_save_code.png)
 
@@ -19,7 +19,7 @@
 
 ![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/filesave1.png)
 
-##Location using GPS and google maps API
+## Location using GPS and google maps API
 
 ![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/map_code.png)
 
