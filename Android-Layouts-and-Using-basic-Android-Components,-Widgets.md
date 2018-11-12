@@ -1,6 +1,6 @@
 ## Screenshot of the Welcome Screen consisting of
 Linear Layout(Both Horizontal and Vertical)
-![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/Screen%20Shot%202018-10-28%20at%201.07.55%20PM.png)
+![]
 
 ### Various widgets such as Spinner, Buttons, TextView are used
 
