@@ -1,4 +1,4 @@
-#Important to set all the Android Hardware permissions in Manifest.xml file
+# Important to set all the Android Hardware permissions in Manifest.xml file
 ![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/manifest_permissions.png)
 
 ## Camera Using Bitmaps
