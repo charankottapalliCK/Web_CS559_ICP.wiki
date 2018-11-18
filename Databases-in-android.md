@@ -13,3 +13,9 @@ https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_document
 ![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/SQL_deleted1.png)
 ## Update Code
 ![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/SQL_update.png)
+
+## FireBase Logout
+https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/firebase_logout.png
+
+## FireBase Delete Profile
+![](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/android_documentation/firebase_deleteprofile.png)
